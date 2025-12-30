@@ -46,7 +46,7 @@ Gerekli Final = (60 - (Vize × 0.40)) / 0.60
 1. Bu repoyu klonlayın:
 
 ```bash
-git clone https://github.com/kullaniciadi/vize-final-hesaplama.git
+git clone https://github.com/TheLeX676/vize-final-hesaplama.git
 ```
 
 2. Proje klasörüne girin:
